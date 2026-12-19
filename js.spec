@@ -81,14 +81,14 @@ Static library for %{libname}
 
 %prep
 %setup -qn %{name}-%{real_version}/js/src
-%patch0 -p3 -b .destdir~
-%patch1 -p3 -b .respectcflags~
-%patch2 -p3 -b .bigendian
-%patch3 -p3 -b .libed
-%patch4 -p2 -b .jsf
-%patch9 -p3 -b .array-recursion
-%patch10 -p3 -b .c++11
-%patch11 -p3 -b .arm64
+%patch 0 -p3 -b .destdir~
+%patch 1 -p3 -b .respectcflags~
+%patch 2 -p3 -b .bigendian
+%patch 3 -p3 -b .libed
+%patch 4 -p2 -b .jsf
+%patch 9 -p3 -b .array-recursion
+%patch 10 -p3 -b .c++11
+%patch 11 -p3 -b .arm64
 
 # Rm parts with spurios licenses, binaries
 # Some parts under BSD (but different suppliers): src/assembler
